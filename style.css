@@ -1,0 +1,41 @@
+body {
+  background: #1e1e2f;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  gap: 20px;
+}
+
+.weather-card {
+  background: #2a2a40;
+  border-radius: 15px;
+  padding: 20px;
+  gap: 10px;
+}
+
+.weather-icon {
+  width: 70px;
+}
+
+.forecast-card {
+  background: #33334d;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px 0;
+  
+
+}
+
+.forecast-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding-bottom: 10px;
+}
+
+.forecast-scroll .forecast-hour {
+  min-width: 80px;
+  text-align: center;
+  background: #33334d;
+  border-radius: 10px;
+  padding: 10px;
+}
